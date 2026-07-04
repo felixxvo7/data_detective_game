@@ -1,0 +1,6 @@
+{
+  "name": "Vụ án cuối tuần tại Villa Sinofa",
+  "description": "Trò chơi điều tra phá án dựa trên dữ liệu và tư duy phản biện tại Villa Sinofa. Tìm ra hung thủ bằng cách phân tích RFID, cảm biến và biểu đồ tài chính.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
